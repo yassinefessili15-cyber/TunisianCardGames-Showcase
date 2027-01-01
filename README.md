@@ -22,6 +22,16 @@ Two standalone 3D Tunisian multiplayer card games engineered in **Unity 6 (URP, 
 
 ## Screenshots
 
+### Rami Bel Tounsi
+
+| Gameplay 1 | Gameplay 2 |
+|---|---|
+| ![Rami Bel Tounsi gameplay screenshot 1](media/rami/rami-gameplay-01.webp) | ![Rami Bel Tounsi gameplay screenshot 2](media/rami/rami-gameplay-02.webp) |
+
+| Gameplay 3 | Gameplay 4 |
+|---|---|
+| ![Rami Bel Tounsi gameplay screenshot 3](media/rami/rami-gameplay-03.webp) | ![Rami Bel Tounsi gameplay screenshot 4](media/rami/rami-gameplay-04.webp) |
+
 ### Chkobba Bel Tounsi
 
 | Match — initial state | Match — later turn |
