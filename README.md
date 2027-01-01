@@ -22,7 +22,15 @@ Two standalone 3D Tunisian multiplayer card games engineered in **Unity 6 (URP, 
 
 ## Screenshots
 
-Original Chkobba screenshots are being added to `media/`.
+### Chkobba Bel Tounsi
+
+| Match — initial state | Match — later turn |
+|---|---|
+| ![Chkobba match table](media/chkoba/chkoba-table-capture.webp) | ![Chkobba match table, later turn](media/chkoba/chkoba-table-capture-followup.webp) |
+
+| Pause menu | Title screen |
+|---|---|
+| ![Chkobba pause menu](media/chkoba/chkoba-pause-menu.webp) | ![Chkobba title screen](media/chkoba/chkoba-title-screen.webp) |
 
 ---
 
